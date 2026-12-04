@@ -1,0 +1,16 @@
+{
+  "client_id": "https://gist.githubusercontent.com/jermaineharris/85564299423216e4ce191eb074f0ba30/raw/awin-client-metadata.json",
+  "client_name": "Devin CLI",
+  "redirect_uris": [
+    "http://localhost:8765/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid offline_access user:readGatekeeper user:readAuthorizationServerToken"
+}
