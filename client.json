@@ -1,5 +1,5 @@
 {
-  "client_id": "https://gist.githubusercontent.com/jermaineharris/85564299423216e4ce191eb074f0ba30/raw/awin-client-metadata.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/jermaineharris/awin-mcp-client@main/client.json",
   "client_name": "Devin CLI",
   "redirect_uris": [
     "http://localhost:8765/callback"
