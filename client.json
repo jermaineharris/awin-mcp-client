@@ -2,6 +2,7 @@
   "client_id": "https://jermaineharris.github.io/awin-mcp-client/client.json",
   "client_name": "Devin CLI",
   "redirect_uris": [
+    "https://jermaineharris.github.io/awin-mcp-client/callback.html",
     "http://localhost:8765/callback"
   ],
   "grant_types": [

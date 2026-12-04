@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Awin auth</title></head><body>
+<p>Completing sign-in...</p>
+<script>
+  // Forward OAuth callback params to the local Devin CLI listener
+  var target = "http://localhost:8765/callback" + window.location.search;
+  document.body.innerHTML = '<p>Completing sign-in... <a href="' + target + '">click here if nothing happens</a></p>';
+  window.location.replace(target);
+</script>
+</body></html>
